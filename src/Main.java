@@ -3,5 +3,6 @@ public class Main {
         System.out.println("=== Agenda DAM ===");
         Contacto c=new Contacto("Ana","67767676");
         Contacto c2=new Contacto("Pepe","78678676");
+        Contacto c2=new Contacto("Eva","78678676");
     }
 }
